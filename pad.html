@@ -1,0 +1,371 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:Calibri;
+	panose-1:2 15 5 2 2 2 4 3 2 4;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:8.0pt;
+	margin-left:0in;
+	line-height:115%;
+	font-size:12.0pt;
+	font-family:"Calibri",sans-serif;}
+.MsoChpDefault
+	{font-family:"Calibri",sans-serif;}
+.MsoPapDefault
+	{margin-bottom:8.0pt;
+	line-height:115%;}
+@page WordSection1
+	{size:8.5in 11.0in;
+	margin:1.0in 1.0in 1.0in 1.0in;}
+div.WordSection1
+	{page:WordSection1;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-US style='word-wrap:break-word'>
+
+<div class=WordSection1>
+
+<p class=MsoNormal>&lt;!doctype html&gt;</p>
+
+<p class=MsoNormal>&lt;html lang=&quot;en&quot;&gt;</p>
+
+<p class=MsoNormal>&lt;head&gt;</p>
+
+<p class=MsoNormal>  &lt;meta charset=&quot;utf-8&quot; /&gt;</p>
+
+<p class=MsoNormal>  &lt;meta name=&quot;viewport&quot;
+content=&quot;width=device-width,initial-scale=1&quot; /&gt;</p>
+
+<p class=MsoNormal>  &lt;title&gt;TradiCore | Official Pad (A4)&lt;/title&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>  &lt;link rel=&quot;preconnect&quot;
+href=&quot;https://fonts.googleapis.com&quot;&gt;</p>
+
+<p class=MsoNormal>  &lt;link rel=&quot;preconnect&quot;
+href=&quot;https://fonts.gstatic.com&quot; crossorigin&gt;</p>
+
+<p class=MsoNormal>  &lt;link
+href=&quot;https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;display=swap&quot;
+rel=&quot;stylesheet&quot;&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>  &lt;script
+src=&quot;https://cdn.jsdelivr.net/npm/qrcode@1.5.3/build/qrcode.min.js&quot;&gt;&lt;/script&gt;</p>
+
+<p class=MsoNormal>  &lt;script
+src=&quot;https://cdn.jsdelivr.net/npm/jsbarcode@3.11.6/dist/JsBarcode.all.min.js&quot;&gt;&lt;/script&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>  &lt;style&gt;</p>
+
+<p class=MsoNormal>    :root{--ink:#0b1220;--muted:#4b5563;--line:#d1d5db}</p>
+
+<p class=MsoNormal>   
+html,body{margin:0;padding:0;font-family:Inter,system-ui,Segoe
+UI,Roboto,Arial,sans-serif;color:var(--ink)}</p>
+
+<p class=MsoNormal>   
+.toolbar{position:fixed;top:12px;left:12px;display:flex;gap:10px;z-index:10}</p>
+
+<p class=MsoNormal>   
+.btn{background:#111827;color:#fff;border:0;border-radius:10px;padding:10px
+12px;font-weight:800;cursor:pointer}</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    .page{</p>
+
+<p class=MsoNormal>      width:210mm;min-height:297mm;</p>
+
+<p class=MsoNormal>      margin:0 auto;background:#fff;</p>
+
+<p class=MsoNormal>      padding:16mm 14mm 16mm;</p>
+
+<p class=MsoNormal>      position:relative;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>    .head{</p>
+
+<p class=MsoNormal>      display:flex;justify-content:space-between;gap:10mm;</p>
+
+<p class=MsoNormal>      border-bottom:2px solid var(--ink);</p>
+
+<p class=MsoNormal>      padding-bottom:10mm;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>    .brand{display:flex;gap:10mm;align-items:center}</p>
+
+<p class=MsoNormal>    .mark{</p>
+
+<p class=MsoNormal>      width:18mm;height:18mm;border:2px solid
+var(--ink);border-radius:5mm;</p>
+
+<p class=MsoNormal>     
+display:grid;place-items:center;font-weight:900;letter-spacing:.5mm</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>    .name{font-size:18pt;font-weight:900;line-height:1.1}</p>
+
+<p class=MsoNormal>   
+.tag{font-size:10.5pt;color:var(--muted);font-weight:700}</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>   
+.info{text-align:right;font-size:9.5pt;color:var(--muted);line-height:1.35}</p>
+
+<p class=MsoNormal>    .info b{color:var(--ink)}</p>
+
+<p class=MsoNormal>   
+.codes{display:flex;gap:8mm;justify-content:flex-end;align-items:flex-end;margin-top:3mm}</p>
+
+<p class=MsoNormal>    #qr{width:28mm;height:28mm}</p>
+
+<p class=MsoNormal>    #bc{width:60mm;height:14mm}</p>
+
+<p class=MsoNormal>   
+.small{font-size:8pt;color:var(--muted);margin-top:2mm;text-align:right}</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    .body{padding-top:10mm;font-size:11pt;min-height:215mm}</p>
+
+<p class=MsoNormal>    .line{margin-top:8mm;border-bottom:1px solid
+var(--line)}</p>
+
+<p class=MsoNormal>    .foot{</p>
+
+<p class=MsoNormal>      position:absolute;left:14mm;right:14mm;bottom:12mm;</p>
+
+<p class=MsoNormal>      border-top:1px solid var(--line);</p>
+
+<p class=MsoNormal>      padding-top:4mm;</p>
+
+<p class=MsoNormal>      display:flex;justify-content:space-between;gap:10mm;</p>
+
+<p class=MsoNormal>      font-size:9pt;color:var(--muted)</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>    @media print{.toolbar{display:none}}</p>
+
+<p class=MsoNormal>  &lt;/style&gt;</p>
+
+<p class=MsoNormal>&lt;/head&gt;</p>
+
+<p class=MsoNormal>&lt;body&gt;</p>
+
+<p class=MsoNormal>  &lt;div class=&quot;toolbar&quot;&gt;</p>
+
+<p class=MsoNormal>    &lt;button class=&quot;btn&quot;
+onclick=&quot;window.print()&quot;&gt;Print Pad (A4)&lt;/button&gt;</p>
+
+<p class=MsoNormal>    &lt;button class=&quot;btn&quot;
+onclick=&quot;history.back()&quot;&gt;Back&lt;/button&gt;</p>
+
+<p class=MsoNormal>  &lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>  &lt;section class=&quot;page&quot;&gt;</p>
+
+<p class=MsoNormal>    &lt;div class=&quot;head&quot;&gt;</p>
+
+<p class=MsoNormal>      &lt;div class=&quot;brand&quot;&gt;</p>
+
+<p class=MsoNormal>        &lt;div class=&quot;mark&quot;&gt;TC&lt;/div&gt;</p>
+
+<p class=MsoNormal>        &lt;div&gt;</p>
+
+<p class=MsoNormal>          &lt;div
+class=&quot;name&quot;&gt;TradiCore&lt;/div&gt;</p>
+
+<p class=MsoNormal>          &lt;div class=&quot;tag&quot;&gt;Corporate
+Procurement • Supply • Trading&lt;/div&gt;</p>
+
+<p class=MsoNormal>        &lt;/div&gt;</p>
+
+<p class=MsoNormal>      &lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>      &lt;div&gt;</p>
+
+<p class=MsoNormal>        &lt;div class=&quot;info&quot;&gt;</p>
+
+<p class=MsoNormal>          &lt;div&gt;&lt;b&gt;Corporate / Head
+Office:&lt;/b&gt; 7-F1, 6th floor, Dilara Tower&lt;/div&gt;</p>
+
+<p class=MsoNormal>          &lt;div&gt;77, C R Dutta Road, Hatirpool,
+Dhaka-1205&lt;/div&gt;</p>
+
+<p class=MsoNormal>          &lt;div&gt;&lt;b&gt;Mobile:&lt;/b&gt; +8801538 146
+696&lt;/div&gt;</p>
+
+<p class=MsoNormal>          &lt;div&gt;&lt;b&gt;Email:&lt;/b&gt;
+tradicorebd@gmail.com&lt;/div&gt;</p>
+
+<p class=MsoNormal>        &lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        &lt;div class=&quot;codes&quot;&gt;</p>
+
+<p class=MsoNormal>          &lt;canvas id=&quot;qr&quot;&gt;&lt;/canvas&gt;</p>
+
+<p class=MsoNormal>          &lt;svg id=&quot;bc&quot;&gt;&lt;/svg&gt;</p>
+
+<p class=MsoNormal>        &lt;/div&gt;</p>
+
+<p class=MsoNormal>        &lt;div class=&quot;small&quot;&gt;QR: Save Contact
+• Barcode: TRADICORE-BD&lt;/div&gt;</p>
+
+<p class=MsoNormal>      &lt;/div&gt;</p>
+
+<p class=MsoNormal>    &lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    &lt;div class=&quot;body&quot;&gt;</p>
+
+<p class=MsoNormal>      &lt;div&gt;&lt;b&gt;Date:&lt;/b&gt;
+______________________&lt;/div&gt;</p>
+
+<p class=MsoNormal>      &lt;div
+style=&quot;margin-top:6mm&quot;&gt;&lt;b&gt;Ref:&lt;/b&gt;
+______________________&lt;/div&gt;</p>
+
+<p class=MsoNormal>      &lt;div class=&quot;line&quot;&gt;&lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>      &lt;div style=&quot;margin-top:10mm&quot;&gt;</p>
+
+<p class=MsoNormal>        &lt;b&gt;To&lt;/b&gt;&lt;br/&gt;</p>
+
+<p class=MsoNormal>       
+__________________________________________&lt;br/&gt;</p>
+
+<p class=MsoNormal>        __________________________________________</p>
+
+<p class=MsoNormal>      &lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>      &lt;div
+style=&quot;margin-top:8mm&quot;&gt;&lt;b&gt;Subject:&lt;/b&gt;
+__________________________________________&lt;/div&gt;</p>
+
+<p class=MsoNormal>      &lt;div class=&quot;line&quot;&gt;&lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>      &lt;div style=&quot;margin-top:10mm&quot;&gt;</p>
+
+<p class=MsoNormal>        Dear Sir/Madam,&lt;br/&gt;&lt;br/&gt;</p>
+
+<p class=MsoNormal>       
+....................................................................................................................&lt;br/&gt;</p>
+
+<p class=MsoNormal>       
+....................................................................................................................&lt;br/&gt;</p>
+
+<p class=MsoNormal>       
+....................................................................................................................&lt;br/&gt;</p>
+
+<p class=MsoNormal>       
+....................................................................................................................&lt;br/&gt;</p>
+
+<p class=MsoNormal>       
+....................................................................................................................&lt;br/&gt;&lt;br/&gt;</p>
+
+<p class=MsoNormal>        Sincerely,&lt;br/&gt;&lt;br/&gt;&lt;br/&gt;</p>
+
+<p class=MsoNormal>        ___________________________&lt;br/&gt;</p>
+
+<p class=MsoNormal>        &lt;b&gt;Authorized Signatory&lt;/b&gt;&lt;br/&gt;</p>
+
+<p class=MsoNormal>        TradiCore</p>
+
+<p class=MsoNormal>      &lt;/div&gt;</p>
+
+<p class=MsoNormal>    &lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    &lt;div class=&quot;foot&quot;&gt;</p>
+
+<p class=MsoNormal>      &lt;div&gt;TradiCore • Dhaka-1205,
+Bangladesh&lt;/div&gt;</p>
+
+<p class=MsoNormal>      &lt;div&gt;Mobile: +8801538 146 696 • Email:
+tradicorebd@gmail.com&lt;/div&gt;</p>
+
+<p class=MsoNormal>    &lt;/div&gt;</p>
+
+<p class=MsoNormal>  &lt;/section&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>  &lt;script&gt;</p>
+
+<p class=MsoNormal>    const vcard =</p>
+
+<p class=MsoNormal>`BEGIN:VCARD</p>
+
+<p class=MsoNormal>VERSION:3.0</p>
+
+<p class=MsoNormal>FN:TradiCore</p>
+
+<p class=MsoNormal>ORG:TradiCore</p>
+
+<p class=MsoNormal>TEL;TYPE=CELL:+8801538146696</p>
+
+<p class=MsoNormal>EMAIL:tradicorebd@gmail.com</p>
+
+<p class=MsoNormal>ADR;TYPE=WORK:;;7-F1, 6th floor, Dilara Tower, 77, C R Dutta
+Road, Hatirpool, Dhaka-1205, Bangladesh;;;;</p>
+
+<p class=MsoNormal>END:VCARD`;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    QRCode.toCanvas(document.getElementById(&quot;qr&quot;),
+vcard, { width: 140, margin: 1, errorCorrectionLevel: &quot;M&quot; });</p>
+
+<p class=MsoNormal>    JsBarcode(&quot;#bc&quot;, &quot;TRADICORE-BD&quot;, {
+format:&quot;CODE128&quot;, displayValue:false, margin:0, height:40 });</p>
+
+<p class=MsoNormal>  &lt;/script&gt;</p>
+
+<p class=MsoNormal>&lt;/body&gt;</p>
+
+<p class=MsoNormal>&lt;/html&gt;</p>
+
+</div>
+
+</body>
+
+</html>
